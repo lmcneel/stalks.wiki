@@ -1,0 +1,1 @@
+Bookmark for a home page to test the wiki
