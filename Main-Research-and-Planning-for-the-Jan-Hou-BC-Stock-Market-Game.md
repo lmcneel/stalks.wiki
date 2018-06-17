@@ -8,9 +8,9 @@ Source: https://github.com/csherrod/Project-3/blob/master/README.md
 1. App Questions
 1. MVP Level 1
 1. MVP Level 2
-1. Suggestions
 
-## Before I get to answering some of the question regarding the project
+
+## Brief overview on Stocks
 * Along with the research of creating a good game and figuring out what tech stack would work best for this type of application we really need to more clearly define what kind of features we need to have to obtain our “MVP”. I think defining that really supersedes everything. I don’t want to get bogged down in doing unnecessary research while we haven’t crystalized what we want the end product to be. 
 
 * First off, the real stock market is enormously complex. Basically you have stocks, bonds, commodities, options and futures and each one of these categories has thousands upon thousands of investment options within them.
@@ -31,7 +31,7 @@ Source: https://github.com/csherrod/Project-3/blob/master/README.md
 
 * That’s why I think we really need to define our stock market game a little better.
 
-## My Suggestions:
+## Suggestions:
 * Instead of worrying about being realistic let’s think more educational, fun, informative, and the best UI out there.
 
 * Let’s start by just eliminating bonds, commodities, options and futures from the game. Most people don’t start learning about the stock market there anyway. Ideally I’d start with just companies in the S&P 500 but not sure if that would be possible. If not, let’s try and just use data from the Nasdaq. If we figure that out we should be able to add in the NYSE later or vice versa but they both have around 3 thousand companies/investment options. 
@@ -47,8 +47,6 @@ Source: https://github.com/csherrod/Project-3/blob/master/README.md
 * I’d get rid of short selling and margin as well. If we some other stuff built we can circle back to adding this feature as you play longer, build experience, earn points, level up etc.
 
 * Users start out with X number of dollars to invest and go from there. We can talk about how to keep them engaged but one idea I had was having 2 to 3 computer users that all new users will see as friends. These friends have different trading strategies and maybe even make suggestions. They share their portfolio overview with the user so they can see what they’ve invested in and how they’re doing. If our user start’s to lose money maybe one of their friends made some money and don’t mind giving some of it away to our user if the user can help them out with something.
-
-* Not sure about making that all work but mainly I want to just define our MVP so we can do meaningful work on the project and start compartmentalizing this thing.
 
 * Don’t get overwhelmed with learning the stock market just yet. Let’s talk about what we want this thing to do when we’re done. What’s the goal? Why do people want to use it? Stuff like that. After we make some decisions there we can really dig into the research because we’ll have a much better idea of what we want.
 
@@ -71,8 +69,6 @@ Source: https://github.com/csherrod/Project-3/blob/master/README.md
 * Help/Tutorial - might need to be seperated out but a place where users can learn more about how to play the game, submit issues, learn how to invest and different investment strategies. I can not stress how important building a great walk through is going to be for this application. If we decide to target people that are newer to the stock market, (highly recommend) then they need a step by step guide on what to do and the best way to get started.
 * Profile - name, age, strategies
 * Sign Out
-
-
 
 ## Tech Questions
 --------------
