@@ -1,6 +1,6 @@
 ## Making Money
 
-# Ross Messer
+### Ross Messer
 
 I've done some research on options to make money from our stock market game. If we make an app, it seems most of the research suggests making the app free to download. _("According to TechCrunch, more that 90% of apps on the market now are free. Revenues generated from apps that charge for download are expected to go down in incoming years."; "Gartner Research group unrevealed a report, according to which customers will spend 24% more on in-app purchases than on paid-for apps, indicating that people are likely to generate transactions within the app and pay for in-app features, once they are convinced that the app can bring real value.")_ So that leads to in-app purchases being an option. How could we potentially utilize this? I'm not sure due to my limited knowledge on the workings of the stock market. Other options include advertising (interstitial, video, native, incentivized, display ads and banners). We could get paid for each time an ad is displayed, clicked on, or when an app that we advertise for is downloaded. Additionally, we could use email marketing, sponsorship, subscriptions, freemium upsell, amazon underground, collecting and selling data, and affiliate income and referral marketing. (https://thinkmobiles.com/blog/how-do-free-apps-make-money/)
 
