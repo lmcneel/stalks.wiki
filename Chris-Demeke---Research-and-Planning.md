@@ -19,7 +19,7 @@
         - There isn't much on stack over flow [stackoverflow questions 1](https://dba.stackexchange.com/questions/160772/is-mongodb-a-good-fit-to-track-a-stock-portfolio)
 
     - Research for Sequlize(SQL)
-        - This can work if we have a seperate tranaction table for every user.  Functions would have to use realtime data and these tables to calculate portfolio values.
+        - This can work if we join User&Transactions.  Functions would have to use realtime data and these tables to calculate values.
         - We can create tables for Users, All Stocks, Stock Price, Transactions(each user get own transactions table), Holdings, Game Metrics.
         - I had a hard time finding examples of thie implemention [Better-Future](https://github.com/saravena/Better-Future)
         
