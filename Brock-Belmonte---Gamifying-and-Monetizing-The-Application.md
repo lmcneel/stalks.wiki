@@ -1,18 +1,18 @@
 # Gamifying and Monetizing The Application
 
-# Resource Section Guide
+## Resource Section Guide
 1. Character/Office Creation and Customization
 2. Competitive Mode
 3. Monetizing The Application
 
-# 1. Character/Office Creation and Customization
+## 1. Character/Office Creation and Customization
 * When you initially create an account on the application you will be brought to a character creation screen.
   * In the character creation screen you will pick a character that you will be able to customize overtime by spending in game currency. This will allow users to customize their experience and have goals/reasons to earn in game currency.
 * There should be clothing changes, jewelry, furniture, paint colors, etc...
   * Items will become more and more expensive as you scroll through the options creating the drive to unlock certain items.
   * End game (Also known as some of the last items you unlock) should be insanely expensive on purpose causing it to be rare and difficult to get so that people want it more and more.
 
-# 2. Competitive Mode
+## 2. Competitive Mode
 * This would be a mode in which there is a level playing field for all players (new or old) to begin with and it is based strictly on skill and strategy.
   * Items that need to not effect game play in order for it to be fair:
     * Level
