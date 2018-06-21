@@ -44,3 +44,9 @@
     * Quick integration is essential since we are building this project in a couple of weeks 
     * A Quote From Stripe's Website: 
 > "We believe that payments is a problem rooted in code, not finance. We obsessively seek out elegant, composable abstractions that enable robust, scalable, flexible integrations. Because we eliminate needless complexity and extraneous details, you can get up and running with Stripe in just a couple of minutes."  -https://stripe.com/
+  * Stripe is a reputable company
+    * They have many huge customer partners that use them, some you may know are: Lyft, Shopify, Slack, Instacart, and Pinterest 
+  * Constantly adding new features/improvements
+    * Stripe releases new features that improve the API every month
+    * They keep up with the latest of technologies as they are released so they do not become irrelevant
+> https://stripe.com/docs/api
