@@ -36,6 +36,10 @@
   * Offer packages for amounts of money that say they have "Bonuses" for buying them (i.e. $1 = 100, $5 = 500 + 75 BONUS, $10 = 1,000 + 250 BONUS, etc...)
 * Exclusive content
   * Offer purchases for character/office customization that cannot be purchased with in-game currency but has to be purchased with a micro-transaction (cycle them so that they are more rare and you cannot buy them at any time creating urgency with a timer for when it will cycle)
+  * Loot boxes with random prizes inside, rare items that are exclusive to them as well causing users to buy more and more until they randomly unlock their desired prize
+    * Two options for duplicates
+      * Don't have them and only unlock items you do not yet have
+      * Give the users in game currency for the duplicate items that they receive so that they still get something
 
 ## 4. Research About Accepting Payments and Legality Behind It
 * Stripe
