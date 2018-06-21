@@ -42,4 +42,4 @@
   * Stripe is an API that is said to be very easy to use, ability to scale with the app, and quick integration
     * These three advantages will play a large factor in the application
     * Quick integration is essential since we are building this project in a couple of weeks 
-    * > We believe that payments is a problem rooted in code, not finance. We obsessively seek out elegant, composable abstractions that enable robust, scalable, flexible integrations. Because we eliminate needless complexity and extraneous details, you can get up and running with Stripe in just a couple of minutes.
+    * A Quote From Stripe's Website: > "We believe that payments is a problem rooted in code, not finance. We obsessively seek out elegant, composable abstractions that enable robust, scalable, flexible integrations. Because we eliminate needless complexity and extraneous details, you can get up and running with Stripe in just a couple of minutes."  -https://stripe.com/
