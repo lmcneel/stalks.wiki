@@ -38,3 +38,8 @@
   * Offer purchases for character/office customization that cannot be purchased with in-game currency but has to be purchased with a micro-transaction (cycle them so that they are more rare and you cannot buy them at any time creating urgency with a timer for when it will cycle)
 
 ## 4. Research About Accepting Payments and Legality Behind It
+* Stripe
+  * Stripe is an API that is said to be very easy to use, ability to scale with the app, and quick integration
+    * These three advantages will play a large factor in the application
+    * Quick integration is essential since we are building this project in a couple of weeks 
+    * > We believe that payments is a problem rooted in code, not finance. We obsessively seek out elegant, composable abstractions that enable robust, scalable, flexible integrations. Because we eliminate needless complexity and extraneous details, you can get up and running with Stripe in just a couple of minutes.
