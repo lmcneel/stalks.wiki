@@ -3,11 +3,12 @@
 ## Resource Section Guide
 1. Character/Office Creation and Customization
 2. Competitive Mode
-3. Monetizing The Application
+3. Ideas For Monetizing The Application
+4. Research About Accepting Payments and Legality Behind It
 
 ## 1. Character/Office Creation and Customization
-* When you initially create an account on the application you will be brought to a character creation screen.
-  * In the character creation screen you will pick a character that you will be able to customize overtime by spending in game currency. This will allow users to customize their experience and have goals/reasons to earn in game currency.
+* Character Creation Screen
+  * This screen shows when someone makes a new account. In the character creation screen you will pick a character that you will be able to customize overtime by spending in game currency. This will allow users to customize their experience and have goals/reasons to earn in game currency.
 * There should be clothing changes, jewelry, furniture, paint colors, etc...
   * Items will become more and more expensive as you scroll through the options creating the drive to unlock certain items.
   * End game (Also known as some of the last items you unlock) should be insanely expensive on purpose causing it to be rare and difficult to get so that people want it more and more.
@@ -29,3 +30,11 @@
   * In game currency
   * (Users that hold a spot on the leader board when the market closes could receive a reward as well motivating them to keep their rank up)
 
+## 3. Ideas For Monetizing The Application
+* Ability to purchase in-game currency
+  * The in game currency will be extremely inflated in relation to a normal U.S. Dollar (something like $1 = 100 in-game currency)
+  * Offer packages for amounts of money that say they have "Bonuses" for buying them (i.e. $1 = 100, $5 = 500 + 75 BONUS, $10 = 1,000 + 250 BONUS, etc...)
+* Exclusive content
+  * Offer purchases for character/office customization that cannot be purchased with in-game currency but has to be purchased with a micro-transaction (cycle them so that they are more rare and you cannot buy them at any time creating urgency with a timer for when it will cycle)
+
+## 4. Research About Accepting Payments and Legality Behind It
