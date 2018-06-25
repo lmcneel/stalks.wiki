@@ -20,7 +20,7 @@ Date: June, 24 2018
 
 
 ## Badges and Rewards
-- Form a separate team to come up with at least 30 ideas
+- Form a separate team to come up with at least 30 ideas to implement option C
     - Many will have multiple levels, like bronze, silver, gold…
     - Some will be trophies
     - Research bonuses
