@@ -1,5 +1,7 @@
 # Project Three: Game Guidelines
 --------------
+Date: June, 24 2018
+--------------
 ## Objectives
 - Target Demographic: 16 to 38
 - How to keep players coming back to application
