@@ -45,7 +45,7 @@ Date: June, 24 2018
     - Email
     - Username
     - Password
-    - Avatar
+    - Option C*
     - Starting Cash: 10,000
     - Weekly salary: 1,000 (not final)
     - Daily Bonus:  100 each day you log in consecutively, after 10 days 1000 bonus for each day, resets if you miss a day
@@ -53,3 +53,7 @@ Date: June, 24 2018
 - Selling Stock
 - Side Games
 - Dashboard & Portfolio Calculation
+
+
+Option C: Stock Market Pets
+Instead of an avatar, the user picks a pet from the list of animals associated with the stock market (the bull, bear, wolf, chicken, pig, ect). The user has to care for their pet by playing the stock market. A users good or bad performance in the stock market will have affects on the pet. The pet could level up, grow up, be healthy or sick based on how the user plays. Similar to option A and B, earnings could also buy items, power ups, ect. for their pet.  Think tamagotchi or neo pets meets the stock market.
