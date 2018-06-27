@@ -82,7 +82,7 @@ Its a little hard to define the competition since the ideas is still bit abstrac
 
 ## What APIs may benefit for a stock market game? 
 (neeed to research these further)
-*   https://iextrading.com/developer/   - Says Free API
+*   https://iextrading.com/developer/   - Says Free API - I recommend we go with this API since it is a little cleaner, offers a "last quoted price", allows up to 100 request per second, and brings in some news headlines with ticker.
 *   https://www.alphavantage.co/        - Says Free API
 *   https://www.programmableweb.com/news/96-stocks-apis-bloomberg-nasdaq-and-etrade/2013/05/22
 *   http://www.xignite.com/             - I don't think this one is free
